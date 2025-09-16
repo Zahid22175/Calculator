@@ -1,0 +1,140 @@
+body {
+    background-color: #32414c;
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Container Style */
+  .container {
+    background-color: #28333b;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    width: 280px;
+    animation: slideFadeIn 1s ease-out forwards;
+    opacity: 0;
+  }
+  
+  /* Animate on load */
+  @keyframes slideFadeIn {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  h1 {
+    margin: 0 0px 15px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  /* Input Field Styling */
+  input[type="text"] {
+    width: 100%;
+    height: 60px;
+    font-size: 1.4em;
+    padding: 0 15px;
+    border: none;
+    border-radius: 8px;
+    text-align: right;
+    color: white;
+    margin-bottom: 20px;
+    background-color: #3e4151;
+  }
+  
+  input[type="text"]:focus {
+    outline: none;
+  }
+  
+  /* Buttons Grid */
+  .btn {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  
+  /* Button Style */
+  button {
+    padding: 15px 0;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #2b3841;
+    color: white;
+    box-shadow: 0 6px 10px rgba(0, 0, 33, 0.4);
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  
+  button:hover {
+    background-color: #373a4a;
+    transform: scale(1.02);
+  }
+  
+  .equal {
+    background-color: #2ecc71;
+    grid-row: span 2;
+    /*  Equal button ko 2 columns ka bana diya */
+  }
+  
+  .equal:hover {
+    background-color: #40d984;
+  }
+  
+  .equal:hover {
+    background-color: #40d984;
+  }
+  
+  .clear {
+    background-color: #e74c3c;
+  }
+  
+  .clear:hover {
+    background-color: #ff6b6b;
+  }
+  
+  /* Smooth transition for all buttons */
+  button {
+    padding: 15px 0;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #2b3841;
+    color: white;
+    box-shadow: 0 6px 10px rgba(0, 0, 33, 0.4);
+    transition: background-color 0.3s, transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  
+  /* Hover effect */
+  button:hover {
+    background-color: #373a4a;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 14px rgba(0, 0, 33, 0.5);
+  }
+  
+  /* Press (active) effect */
+  button:active {
+    transform: translateY(0px);
+    box-shadow: 0 4px 8px rgba(0, 0, 33, 0.3);
+  }
+  
+  /* Equal button hover */
+  .equal:hover {
+    background-color: #40d984;
+  }
+  
+  /* Clear button hover */
+  .clear:hover {
+    background-color: #ff6b6b;
+  }
